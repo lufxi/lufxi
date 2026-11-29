@@ -47,8 +47,8 @@
 | **[Notveya](https://github.com/lufxi/Notveya)** | A classroom notes and video-sharing platform built to streamline academic resource access for students and educators. | `Python` `Flask` `MySQL` |
 | **[Zelmoriq](https://github.com/lufxi/Zelmoriq)** | A college notes-sharing portal featuring HOD-verified teacher uploads, search discovery, ratings, and downloads. | `PHP` `MySQL` `HTML/CSS` |
 | **[HireReady](https://github.com/lufxi/HireReady)** | An ATS Resume Buider website that Career and interview preparation platform designed to help candidates organize and get job-ready. | `Web Development` |
-| **[ZhynorCalculator](https://github.com/lufxi/ZhynorCalculator)** | Custom interactive calculator web application with clean UI and responsive logic. | 'Java' 'Kotlin' 'xml' |
-| **[guardianring](https://github.com/lufxi/guardianring)** | Web presence, homepage, privacy policy, and terms of service for the Guardian Ring application. | 'Java' 'Kotlin' 'xml' |
+| **[ZhynorCalculator](https://github.com/lufxi/ZhynorCalculator)** | Custom interactive calculator web application with clean UI and responsive logic. | 'java' 'kotlin' 'xml' |
+| **[guardianring](https://github.com/lufxi/guardianring)** | Web presence, homepage, privacy policy, and terms of service for the Guardian Ring application. | 'java' 'kotlin' 'xml' |
 
 ---
 
